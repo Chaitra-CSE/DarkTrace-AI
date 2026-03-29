@@ -1,0 +1,166 @@
+/* Premium Dark Theme for DarkTrace */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Main container styling */
+.stApp {
+    background: linear-gradient(135deg, #0a0e1a 0%, #0f1322 100%);
+}
+
+/* Headers */
+h1, h2, h3 {
+    background: linear-gradient(135deg, #00d4ff 0%, #7c4dff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 700 !important;
+}
+
+/* Cards */
+.css-1r6slb0, .css-1v3fvcr {
+    background: rgba(18, 22, 35, 0.8) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 212, 255, 0.1);
+    border-radius: 20px !important;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.css-1r6slb0:hover {
+    border-color: rgba(0, 212, 255, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(0, 212, 255, 0.1);
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, #00d4ff 0%, #7c4dff 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 24px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 212, 255, 0.4);
+}
+
+/* Metric Cards */
+[data-testid="stMetric"] {
+    background: rgba(26, 31, 46, 0.6);
+    border-radius: 15px;
+    padding: 15px;
+    border: 1px solid rgba(0, 212, 255, 0.2);
+}
+
+[data-testid="stMetric"] label {
+    color: #00d4ff !important;
+    font-weight: 600;
+}
+
+[data-testid="stMetric"] .stMetricValue {
+    color: white !important;
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background: rgba(18, 22, 35, 0.8);
+    border-radius: 15px;
+    padding: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 10px;
+    padding: 8px 20px;
+    font-weight: 600;
+    color: #888;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, #00d4ff 0%, #7c4dff 100%);
+    color: white !important;
+}
+
+/* Input fields */
+.stTextInput > div > div > input, .stTextArea > div > div > textarea {
+    background: rgba(18, 22, 35, 0.8) !important;
+    border: 1px solid rgba(0, 212, 255, 0.2) !important;
+    border-radius: 12px !important;
+    color: white !important;
+    padding: 12px !important;
+}
+
+.stTextInput > div > div > input:focus, .stTextArea > div > div > textarea:focus {
+    border-color: #00d4ff !important;
+    box-shadow: 0 0 0 2px rgba(0, 212, 255, 0.2);
+}
+
+/* Sidebar */
+.css-1d391kg {
+    background: rgba(10, 14, 26, 0.95) !important;
+    border-right: 1px solid rgba(0, 212, 255, 0.1);
+}
+
+/* Alerts and Status */
+.stAlert {
+    border-radius: 12px !important;
+    border-left-width: 4px !important;
+}
+
+/* Progress bar */
+.stProgress > div > div {
+    background: linear-gradient(90deg, #00d4ff 0%, #7c4dff 100%);
+}
+
+/* Expander */
+.streamlit-expanderHeader {
+    background: rgba(18, 22, 35, 0.8);
+    border-radius: 12px;
+    border: 1px solid rgba(0, 212, 255, 0.1);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(18, 22, 35, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #00d4ff 0%, #7c4dff 100%);
+    border-radius: 4px;
+}
+
+/* Animations */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(0, 212, 255, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(0, 212, 255, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 212, 255, 0);
+    }
+}
+
+.emergency-alert {
+    animation: pulse 1.5s infinite;
+    background: linear-gradient(135deg, #ff3366 0%, #ff6b3d 100%);
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+}
